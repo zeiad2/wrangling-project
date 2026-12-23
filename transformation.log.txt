@@ -1,0 +1,5 @@
+2026-12-08T02:05:55.044435 - Processing: wikipedia_egyptian_league_2023_24_20261207.html
+2026-12-08T02:05:55.737675 - Matches extracted: 306
+2026-12-08T02:05:55.753820 - Teams extracted: 35
+2026-12-08T02:05:55.753820 - Matches saved: C:\Users\hp\Desktop\wrangling\data\interim\egyptian_league_2023_24_matches.csv
+2026-12-08T02:05:55.753820 - Team table saved: C:\Users\hp\Desktop\wrangling\data\interim\egyptian_league_2023_24_team_table.csv

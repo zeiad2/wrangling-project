@@ -1,0 +1,4 @@
+2026-12-08 02:01:49,975 - INFO - Processed season 2324: 380 rows
+2026-12-11 22:11:42,637 - INFO - Processed season 2324: 380 rows
+2026-12-11 23:35:23,177 - INFO - Processed season 2324: 380 rows
+2026-12-12 00:17:04,701 - INFO - Processed season 2324: 380 rows
