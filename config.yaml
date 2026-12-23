@@ -1,0 +1,43 @@
+
+project:
+  name: "Football League Results and Team Dataset"
+  timezone: "UTC"
+
+seasons:
+  - "2324"
+
+paths:
+  raw: "data/raw"
+  interim: "data/interim"
+  rejected: "data/rejected"
+  final: "data/final"
+  reports: "reports"
+  figures: "reports/figures"
+  logs: "logs"
+
+sources:
+  football_data:
+    name: "Football-Data.co.uk"
+    url: "https://www.football-data.co.uk/mmz4281/2324/E0.csv"
+    league_code: "E0"
+    season: "2324"
+    date_format: "%d/%m/%y"
+
+  egyptian_league:
+    name: "Wikipedia Egyptian Premier League"
+    url: "https://en.wikipedia.org/wiki/2023%E2%80%9324_Egyptian_Premier_League"
+    season: "2023-24"
+
+  thesportsdb:
+    name: "TheSportsDB"
+    base_url: "https://www.thesportsdb.com/api/v1/json"
+    league: "Egyptian Premier League"
+    api_key_env: "THESPORTSDB_API_KEY"
+
+download:
+  timeout: 30
+  max_retries: 3
+  retry_wait_seconds: 2
+  user_agent: "FootballDataWranglingProject/1.0 (contact:ashrafzeiad974@gmail.com)"
+
+

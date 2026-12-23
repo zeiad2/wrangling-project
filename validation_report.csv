@@ -1,0 +1,11 @@
+﻿Check,Status,Details
+Total matches,PASS,Found 686 matches; expected 686
+Unique Match IDs,PASS,Duplicate IDs: 0
+No missing team names,PASS,Missing team values: 0
+Valid scores,PASS,Invalid score rows: 0
+Result consistency,PASS,Incorrect results: 0
+Valid league names,PASS,Invalid league values: 0
+Valid season,PASS,Invalid season rows: 0
+DateUnknown consistency,PASS,Inconsistent date flags: 0
+League match counts,PASS,"Egyptian: 306, English: 380"
+Source consistency,PASS,Incorrect source rows: 0
