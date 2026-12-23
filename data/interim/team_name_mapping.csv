@@ -1,0 +1,19 @@
+﻿Original_Team_Name,Normalized_Team_Name,Team_ID,TheSportsDB_ID,TheSportsDB_Name,TheSportsDB_Alternate_Names,Matched_Name,Match_Method,Match_Score,Mapping_Status
+Al Ahly,al ahly,EGY_AL_AHLY,138995,Al Ahly,"النادي الأهلي للرياضة البدنية‎, Al Ahly Sporting Club, Cairo, Al Ahly SC",Al Ahly,Exact Match,100,Matched
+Al Ittihad,al ittihad,EGY_AL_ITTIHAD,139839,Al Ittihad Alexandria,"Al-Ittihad Alexandria Club, نادي الإتحاد السكندري, El Ittihad El Skandary‎",Al Ittihad Alexandria,Manual Match,100,Matched
+Al Masry,al masry,EGY_AL_MASRY,139844,Al Masry,"Al-Masry Sporting Club, النادي المصري للألعاب الرياضية",Al Masry,Exact Match,100,Matched
+Al Mokawloon Al Arab,al mokawloon al arab,EGY_AL_MOKAWLOON_AL_ARAB,139837,Al-Mokawloon al-Arab,نادي المقاولون العرب,Al-Mokawloon al-Arab,Exact Match,100,Matched
+Baladiyat El Mahalla,baladiyat el mahalla,EGY_BALADIYAT_EL_MAHALLA,,,,Al Ahly,No Reliable Match,44.44,Unmatched
+Ceramica Cleopatra,ceramica cleopatra,EGY_CERAMICA_CLEOPATRA,140795,Ceramica Cleopatra,"Ceramica Cleopatra Football Club, CCFC, Ceramica Cleopatra FC, Ceramica Cleopatra Suez Football Club, نادي سيراميكا كليوباترا لكرة القدم",Ceramica Cleopatra,Exact Match,100,Matched
+ENPPI,enppi,EGY_ENPPI,139841,ENPPI,"ENPPI Sporting Club, نادي إنبي الرياضي‎, Engineering for the Petroleum and Process Industries Sporting Club",ENPPI,Exact Match,100,Matched
+El Dakhleya,el dakhleya,EGY_EL_DAKHLEYA,138995,Al Ahly,"النادي الأهلي للرياضة البدنية‎, Al Ahly Sporting Club, Cairo, Al Ahly SC",Al Ahly,Fuzzy Candidate,66.67,Needs Review
+El Gouna,el gouna,EGY_EL_GOUNA,139845,El Gouna,"El Gouna Football Club, نادي الجونة لكرة القدم",El Gouna,Exact Match,100,Matched
+Ismaily,ismaily,EGY_ISMAILY,,,,Al Ahly,No Reliable Match,42.86,Unmatched
+Modern Future,modern future,EGY_MODERN_FUTURE,,,,Al-Masry Sporting Club,No Reliable Match,34.29,Unmatched
+National Bank of Egypt,national bank of egypt,EGY_NATIONAL_BANK_OF_EGYPT,,,,Petrol Asyout,No Reliable Match,40.0,Unmatched
+Pharco,pharco,EGY_PHARCO,,,,Cairo,No Reliable Match,54.55,Unmatched
+Pyramids,pyramids,EGY_PYRAMIDS,,,,Ceramica Cleopatra,No Reliable Match,30.77,Unmatched
+Smouha,smouha,EGY_SMOUHA,,,,El Gouna,No Reliable Match,42.86,Unmatched
+Tala'ea El Gaish,tala ea el gaish,EGY_TALA_EA_EL_GAISH,,,,Al-Mokawloon al-Arab,No Reliable Match,44.44,Unmatched
+ZED,zed,EGY_ZED,,,,Abu Qir Semad,No Reliable Match,25.0,Unmatched
+Zamalek,zamalek,EGY_ZAMALEK,,,,Al Masry,No Reliable Match,40.0,Unmatched

@@ -1,0 +1,7 @@
+﻿Dataset,Operation,Description,Handling / Result
+English match data,Date parsing,Parsed match dates from the Football-Data.co.uk season file into the project's date field.,The 2023/24 English dataset contains 380 matches; all 380 dates were parsed successfully after correcting the expected date format.
+Egyptian match data,Team-name normalization,Normalized Egyptian team names before comparing them with TheSportsDB team names and alternate names.,Normalization was used to support consistent matching; original team names were retained in the mapping output.
+Egyptian team metadata,Exact and fuzzy matching,Compared league team names against TheSportsDB names and alternate names.,"The mapping output records the matched name, matching method, score, and mapping status."
+Egyptian team metadata,Manual mapping,Applied a manual mapping for Al Ittihad to TheSportsDB team ID 139839.,The Ittihad mapping was marked Matched.
+Egyptian team metadata,Unmatched/review handling,Did not force uncertain team-name matches or invent TheSportsDB IDs.,"Latest result: 7 Matched, 1 Needs Review, and 10 Unmatched out of 18 Egyptian teams."
+Integrated matches,Result consistency,Checked that the Result value agrees with the home and away goal scores.,All integrated match records passed the result-consistency validation.
