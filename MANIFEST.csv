@@ -1,0 +1,4 @@
+file,source_url,retrieved_at_utc,sha256,rows,notes
+football_data_E0_2324_20261207.csv,https://www.football-data.co.uk/mmz4281/2324/E0.csv,2026-12-07T20:52:18.543801+00:00,b2e057b0ed959f198b0f63d2391c01239f3608e6de5db68edab3f88e04d07ff3,380,"Raw English Premier League results, season 2324"
+wikipedia_egyptian_league_2023_24_20261207.html,https://en.wikipedia.org/wiki/2023%E2%80%9324_Egyptian_Premier_League,2026-12-07T20:52:18.933258+00:00,8390916c4cb07652045dfdf5595de6d2423fbaa34ba71eb20581ba5b71937e4d,18,"Raw Egyptian Premier League Wikipedia page, season 2023-24"
+thesportsdb_egyptian_teams_20261207.json,https://www.thesportsdb.com/api/v1/json/123/search_all_teams.php?l=Egyptian+Premier+League,2026-12-07T20:58:09.621093+00:00,f042e212dfaa43d0b95dcf803f176def3cbbb13de869a63349676e9d5963b760,10,Raw TheSportsDB Egyptian Premier League teams response
